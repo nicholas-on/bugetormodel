@@ -1,0 +1,7 @@
+cleanedData/
+__pycache__/
+processed/
+statements/
+venv/
+*.parquet
+.DS_Store

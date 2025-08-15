@@ -1,0 +1,2 @@
+pip install numpy==1.26.4 dill==0.3.6 torch pandas torchtext matplotlib transformers sklearn pip install 
+pip install -U sentence-transformers
